@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROFILE PAGE</title>
+    <link rel="icon" href="../common/images/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/style.css">
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <section class="profile">
+        <h1>プロフィール</h1>
+        <div class="basicinformation">
+          <img src="images/profile.jpeg" alt="プロフィール写真" class="profileimg">
+          <div class="information">
+            <div class="koumoku">
+            <p>名前</p>
+            <p>生年月日</p>
+            <p>出身地</p>
+            <p>一言</p>
+           </div>
+           <div class="naiyou">
+            <p><ruby>遠藤<rt>えんどう</rt>佳菜子<rt>かなこ</rt></ruby></p>
+            <p>○○年○月○日</p>
+            <p>千葉県千葉市</p>
+            <p>大学を卒業後、建設会社で4年間事務職として働いてきました。<br>
+            その後、職業訓練で中央キャリアアップアカデミーに入学し、プログラミングのスキルを学んでいます。</p>
+           </div>
+          </div>
+        </div>
+        <h2>趣味</h2>
+        <div class="hobby">
+            <div class="drive">
+                <h3>ドライブ</h3>
+                <div id="slidearea">
+                  <div id="slide">
+                    <img id="driveimg" src="images/drive1.jpg" alt="夜景">
+                  </div>
+                </div>
+                <div id="btnarea">
+                    <div class="btn" id="prev1">
+                      <img src="../common/images/prevbtn.png" alt="巻き戻しボタン">
+                    </div>
+                    <div class="btn" id="next1">
+                      <img src="../common/images/nextbtn.png" alt="進むボタン">
+                    </div>
+                </div>
+                <p>海や夜景を見に行くのが好きです。</p>
+            </div>
+            <div class="travel">
+                <h3>旅行</h3>
+                <div id="slidearea">
+                  <div id="slide">
+                    <img id="travelimg" src="images/travel1.jpeg" alt="とろろそば">
+                  </div>
+                </div>
+                <div id="btnarea">
+                  <div class="btn" id="prev2">
+                    <img src="../common/images/prevbtn.png" alt="巻き戻しボタン">
+                  </div>
+                  <div class="btn" id="next2">
+                    <img src="../common/images/nextbtn.png" alt="進むボタン">
+                  </div>
+                </div>
+                <p>色んな場所で美味しいものを食べるのが好きです。</p>
+            </div>
+        </div>
+      </section>
+      <section class="career">
+        <h1>経歴</h1>
+        <div class="careers">
+          <p><span>○○○○年3月</span>○○大学卒業</p>
+          <p><span>○○○○年4月</span>○○株式会社入社</p>
+          <p><span>○○○○年3月</span>○○株式会社退社</p>
+          <p><span>○○○○年4月</span>有限会社○○入社</p>
+          <p><span>○○○○年4月</span>有限会社○○退社</p>
+          <p><span>○○○○年5月</span>中央キャリアアップアカデミー入学</p>
+        </div>
+      </section>
+      <section class="skill">
+        <h1>スキル</h1>
+        <div class="skills">
+          <p>HTML/CSSを用いてデザインカンプ通りに再現できるよう、心掛けています。JavaScriptはまだまだ勉強中です。誰が見ても分かりやすいサイトになるよう注意しながら制作しています。</p>
+          <div class="skillitem">
+            <p>Visual Studio Code</p>
+          </div>
+        </div>
+      </section>
+      <section class="strengths">
+        <h1>強み</h1>
+        <p><span>相手の立場になって考える</span><br>
+          事務職として働いていたとき、常に物事を先回りして考えるよう意識していました。そのとき、相手の立場になって何が必要なのか考え、事前に準備をして物事が円滑に進められるよう意識して働いていました。</p>
+      </section>
+    </main>
+    <footer>
+      <p>© 2025 Kanako Endo</p>
+    </footer>
+    <div class="loading"></div>
+    <div class="floating-nav">
+        <a href="../index.html" class="nav-button">HOME</a>
+    </div>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>

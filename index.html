@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP PAGE</title>
+    <link rel="icon" href="common/images/favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/style.css">
+  </head>
+  <body>
+    <header id="home">
+      <nav>
+        <ul class="menu">
+          <li><a href="#home"><img src="images/menu1.png" alt="メニューボタン1"></a></li>
+          <li><a href="#work"><img src="images/menu2.PNG" alt="メニューボタン2"></a></li>
+          <li><a href="#profile"><img src="images/menu3.png" alt="メニューボタン3"></a></li>
+          <li><a href="#contact"><img src="images/menu4.png" alt="メニューボタン4"></a></li>
+        </ul>
+      </nav>
+      <div class="logo">
+          <img src="images/welcomelogo.PNG" alt="ウェルカムロゴ画像" class="welcomeimg">
+          <img src="images/headerimg.jpg" alt="ロゴ画像" class="headerimg">
+      </div>
+    </header>
+    <main>
+        <section class="work" id="work">
+            <h2>WORK</h2>
+            <div class="works">
+                <div class="house">
+                    <div class="imghover">
+                        <a href="work/house/index.html" target="_blank"><img src="images/house.png"></a>
+                        <span>click!</span>
+                    </div>
+                    <h3>リフォームサイト</h3>
+                    <p>架空のリフォームサイトを制作しました。<br>作業時間：約60時間</p>
+                    <div class="tag">
+                        <em>#WEBサイト</em>
+                        <em>#スクール課題</em>
+                        <em>#個人制作</em>
+                    </div>
+                </div>
+                <div class="taichu">
+                    <div class="imghover">
+                        <a href="work/taiwan/taichu/index.html" target="_blank"><img src="images/taichu.png"></a>
+                        <span>click!</span>
+                    </div>
+                    <h3>台湾観光サイト</h3>
+                    <p>架空の台湾観光サイトを制作しました。<br>台中のページを担当<br>作業時間：約60時間</p>
+                    <div class="tag">
+                        <em>#WEBサイト</em>
+                        <em>#スクール課題</em>
+                        <em>#グループワーク</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="profile" id="profile">
+        <h2>PROFILE</h2>
+        <div class="basicinformation">
+          <img src="profile/images/profile.jpeg" alt="プロフィール写真" class="profileimg">
+          <div class="information">
+           <div class="koumoku">
+            <p>名前</p>
+            <p>生年月日</p>
+            <p>出身地</p>
+            <p>一言</p>
+           </div>
+           <div class="naiyou">
+            <p><ruby>遠藤<rt>えんどう</rt>佳菜子<rt>かなこ</rt></ruby></p>
+            <p>○○年○月○日</p>
+            <p>千葉県千葉市</p>
+            <p>大学を卒業後、建設会社で4年間事務職として働いてきました。<br>
+            その後、職業訓練で中央キャリアアップアカデミーに入学し、プログラミングのスキルを学んでいます。</p>
+           </div>
+          </div>
+        </div>
+        <button><a href="profile/index.html">VIEW MORE</a></button>
+        </section>
+        <section class="contact" id="contact">
+            <h2>CONTACT</h2>
+            <form action="" methd="">
+                <p>貴社名<span><input type="text" name="usercompany" placeholder="株式会社○○"></span></p>
+                <p>氏名<span><input type="text" name="username" placeholder="山田 太郎"></span></p>
+                <p>ふりがな<span><input type="text" name="userfurigana" placeholder="やまだ たろう"></span></p>
+                <p>郵便番号<span><input type="text" name="userpost" placeholder="○○○-○○○○"></span></p>
+                <p>住所<span><input type="text" name="useraddress" placeholder=""></span></p>
+                <p>電話番号<span><input type="text" name="usertel" placeholder="ハイフンなし"></span></p>
+                <p>メールアドレス<span><input type="email" name="useremail" placeholder="○○○○＠○○○"></span></p>
+                <p>お問い合わせ内容<span><textarea name="message" placeholder=""></textarea></span></p>
+                <p><input type="submit" value="SEND"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+      <small>© 2025 Kanako Endo</small>
+    </footer>
+    <div class="cursor"></div>
+    <div class="loading"></div>
+    <div class="floating-nav">
+        <a href="#work" class="nav-button">WORK</a>
+        <a href="#profile" class="nav-button">PROFILE</a>
+        <a href="#contact" class="nav-button">CONTACT</a>
+    </div>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>

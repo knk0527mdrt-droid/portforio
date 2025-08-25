@@ -1,0 +1,270 @@
+@charset "UTF-8";
+
+body{
+    background-color: azure;
+    color: rgb(0, 0, 75);
+}
+main{
+    width: 1200px;
+    padding: 0 50px;
+    margin: 0 auto;
+}
+h1 {
+    width: 300px;
+    font-size: 30px;
+    text-align: center;
+    position: relative;
+    background-color: lightskyblue;
+    box-shadow: 0px 0px 0px 5px lightskyblue;
+    border: dashed 2px white;
+    padding: 0.2em 0.5em;
+    margin: 50px 0;
+}
+/*左上の三角*/
+h1:after {
+    position: absolute;
+    content: '';
+    left: -7px;
+    top: -7px;
+    border-width: 0 0 15px 15px;
+    border-style: solid;
+    border-color: #fff #fff #a8d4ff;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+}
+h2 {
+    font-size: 20px;
+    position: relative;
+    padding-left: 25px;
+    margin: 40px 0;
+    width: 100px;
+}
+h2:before {
+    position: absolute;
+    content: '';
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 0;
+    border: none;
+    border-left: solid 15px transparent;
+    border-bottom: solid 15px lightskyblue;
+}
+h2:after {
+    position: absolute;
+    content: '';
+    bottom: -3px;
+    left: 10px;
+    width: 100%;
+    border-bottom: solid 3px lightskyblue;
+}
+h3{
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px auto;
+}
+
+/*---プロフィール---*/
+.basicinformation{
+    display: flex;
+}
+.information{
+    background-color: white;    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+}
+.koumoku p {
+    width: 100px;               
+    font-weight: bold;         
+    margin-right: 10px;        
+    vertical-align: top;         
+}
+.information p{
+    line-height: 2.0;
+}
+.information span{
+    font-weight: bold;
+    margin-right: 20px;
+}
+.profileimg{
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 0 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+
+/*趣味*/
+.hobby{
+    display: flex;
+    border-radius: 15px;
+}
+.hobby p{
+    text-align: center;
+    font-size: 15px;
+}
+.hobby img{
+    width: 250px;
+    height: 250px;
+}
+.drive{
+    width: 400px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    border-radius: 15px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.travel{
+    width: 400px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    border-radius: 15px;
+    margin: 0 auto;
+    padding: 10px;
+}
+#slide {
+    text-align: center;
+}
+#btnarea {
+    display: flex;
+    justify-content: space-around;
+    margin: 10px auto;
+}
+#btnarea img{
+    width: 30px;
+    height: 30px;
+}
+
+/*経歴*/
+.careers{
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    border-radius: 15px;
+    padding: 15px;
+}
+.careers span{
+    margin-right: 20px;
+}
+.career p{
+    line-height: 1.6;
+    margin: 10px auto;
+    text-align: center;
+}
+
+/*スキル*/
+.skills{
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    border-radius: 15px;
+    padding: 20px;
+    line-height: 1.5;
+}
+.skills p{
+    line-height: 2.0;
+}
+.skillitem p{
+    width: 160px;
+    height: 30px;
+    color: white;
+    background-color: steelblue;
+    border-radius: 20px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/*強み*/
+.strengths p{
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    border-radius: 15px;
+    padding: 20px;
+    line-height: 2.0;
+}
+
+/*フッター*/
+footer{
+    font-size: 12px;
+    text-align: center;
+    background-color: white;
+    padding: 15px 0;
+    margin: 50px 0;
+}
+
+/*ナビボタン*/
+.floating-nav {
+    position: fixed;      /* 画面に固定してスクロールしても動かない */
+    bottom: 20px;         
+    right: 20px;        
+    display: flex;        
+    flex-direction: column; /* ボタンを縦方向に並べる */
+    gap: 10px;            /* ボタン間の縦の間隔を10pxに */
+    z-index: 1000;        
+}
+
+/* 各ナビボタンのスタイル */
+.nav-button {
+  display: inline-block;                 /* 幅・高さを指定できるインライン要素に */
+    padding: 10px 16px;    
+    border: 1px solid rgb(0, 0, 75);               
+    background-color: white;          
+    color: rgb(0, 0, 75);                         
+    text-decoration: none;                 /* リンクの下線を消す */
+    border-radius: 5px;                    
+    text-align: center;                   
+    transition: background-color 0.3s,     /* 背景色の変化を滑らかに */
+                transform 0.2s;           /* 拡大縮小の変化も滑らかに */
+}
+
+/* ホバーした時の効果 */
+.nav-button:hover {
+    background-color: rgb(0, 0, 75);
+    color: white;
+}
+
+/* ローディング画面（ページ全体の紙） */
+.loading {
+    position: fixed;                 /* 画面に固定表示、スクロールしても位置が変わらない */
+    top: 0;                          /* 上端に配置 */
+    left: 0;                         /* 左端に配置 */
+    width: 100vw;                     /* ビューポート幅いっぱいに広げる */
+    height: 100vh;                    /* ビューポート高さいっぱいに広げる */
+    background: rgba(255, 255, 255, 0.9);
+    z-index: 9999;                    /* 他の要素より前面に表示 */
+    transform-origin: left center;    /* 回転の支点を左端中央に設定（紙をめくるイメージ） */
+    transform: rotateY(0deg);         /* 初期状態は回転なし（正面向き） */
+    transition: transform 3s ease;    /* transform の変化を3秒かけて滑らかに変化 */
+}
+
+/* ローディング終了時のスタイル → ページがめくれるアニメーション */
+.loading.hide {
+    transform: rotateY(-180deg);      /* 左端を支点にして180度回転、紙がめくれる動き */
+}
+
+
+    @media screen and (max-width: 768px){
+        .body{
+            width: 100%;
+        }
+        h1,h2{
+            margin: 0 auto;
+        }
+
+        /*プロフィール*/
+        .basicinformation{
+        display: block;
+        }
+
+        /*趣味*/
+        .hobby{
+            display: block;
+        }
+        .drive,
+        .travel,
+        .reading{
+            width: 100%;
+        }
+    }

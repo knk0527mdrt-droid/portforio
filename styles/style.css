@@ -1,0 +1,344 @@
+@charset "UTF-8";
+
+body{
+    color: rgb(0, 0, 75);
+    background: linear-gradient(to bottom, white 30%, #f0ffff 100%);
+    margin: 0 auto;
+}
+
+/*---ヘッダー---*/
+.menu{
+    display: flex;
+    justify-content: end;
+    margin: 0 100px 0 auto;
+}
+.menu li{
+    margin: 0 10px;
+    text-align: right;
+}
+header ul{
+    text-align: right;
+}
+.menu img{
+    width: 100px;
+    height: 100px;
+}
+.menu img:hover{
+    transform: scale(1.3);
+    transition: transform 0.3s ease
+}
+.logo{
+    position: relative;
+}
+.headerimg{
+    width: 600px;
+    height: 400px;
+    display: block;
+    margin: 0 200px 0 auto;
+}
+.welcomeimg{
+    width: 400px;
+    height: 300px;
+    position: absolute;
+    top: 70%;
+    left: 25%;
+    transform: translate(-50%,-50%);
+}
+
+
+main{
+    width: 1200px;
+    padding: 0 50px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+h1{
+    /* ベースの文字 */
+  font-size: 48px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+
+  /* 初期状態で少し影をつけて浮かんでる雰囲気に */
+  text-shadow: 0 0 0 rgba(0,0,0,0);
+  
+  /* アニメーション設定 */
+  animation: floatUp 1.5s ease-in-out infinite alternate;
+}
+/* アニメーション定義 */
+@keyframes floatUp {
+  0% {
+    color: #333;
+    text-shadow: 0 0 0 rgba(0,0,0,0);
+    transform: translateY(0px);
+  }
+  100% {
+    color: #111;
+    text-shadow: 0 5px 10px rgba(0,0,0,0.3);
+    transform: translateY(-10px);
+  }
+}
+h2{
+    font-size: 40px;
+    border-top: 1px solid rgb(0, 0, 75);
+    border-bottom: 1px solid rgb(0, 0, 75);
+    text-align: center;
+    padding: 20px 0;
+    margin: 80px auto;
+}
+h3{
+    font-size: 25px;
+    width: 500px;
+    padding: 20px 10px;
+}
+
+/*---ヘッダー---*/
+header {
+  margin: 0 auto;
+}
+
+/*---WORK---*/
+.works{
+    /*display: grid;
+    grid-template-rows: 40vw;
+    grid-template-columns: 50% 50%;*/
+    display: flex;
+}
+.works p{
+    line-height: 1.6;
+    font-size: 18px;
+    border-bottom: 1px solid rgb(0, 0, 75);
+    border-top: 1px solid rgb(0, 0, 75);
+}
+.work img{
+    width: 500px;
+    height: 300px;
+}
+.house{
+    margin: 0 auto;
+}
+.house p{
+    padding: 20px 10px 50px;
+}
+.taichu{
+    margin: 0 auto;
+}
+.taichu p{
+    padding: 20px 10px 20px;
+}
+.tag{
+    display: flex;
+}
+.tag em{
+    font-size: 15px;
+    width: auto;
+    color: white;
+    background-color: steelblue;
+    border-radius: 20px;
+    text-align: left;
+    padding: 8px 12px;
+    margin: 10px 10px;
+}
+
+/*workの写真hoverしたときの設定*/
+.imghover {
+    position: relative;       /* 子要素（文字）を絶対配置するための基準 */
+    display: inline-block;    /* 画像をブロック化しつつ横並びも可能に */
+    overflow: hidden;         /* はみ出した部分を隠す（拡大時に枠外に出ないように） */
+    cursor: pointer;          /* マウスオーバーでポインターに変化 */
+}
+.imghover img {
+    transition: transform 0.3s ease,  /* 拡大・縮小のアニメーションを0.3秒で滑らかに */
+                filter 0.3s ease;     /* 明るさ変更も滑らかに */
+}
+.imghover span {
+    position: absolute;               /* 親に対して絶対位置 */
+    top: 50%;                         /* 縦中央 */
+    left: 50%;                        /* 横中央 */
+    transform: translate(-50%, -50%); /* 完全中央揃え */
+    color: white;                     
+    font-size: 2.0rem;                 
+    opacity: 0;                         /* 初期は非表示 */
+    transition: opacity 0.3s ease;      /* 表示・非表示を滑らかに */
+    text-align: center;                 
+    pointer-events: none;               /* 文字部分でクリックなどの操作を邪魔しない */
+}
+.imghover:hover img {
+    transform: scale(1.05);            /* 5%拡大してズームイン */
+    filter: brightness(70%);           /* 少し暗くして文字を浮かせる */
+}
+.imghover:hover span {
+    opacity: 1;                        /* 文字を表示 */
+}
+
+/*---プロフィール---*/
+.basicinformation{
+    display: flex;
+}
+.basicinformation p{
+    line-height: 2.0;
+}
+.profile img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 0 20px;
+}
+.information{
+    padding: 10px;
+    display: flex;
+}
+.koumoku p {
+    width: 100px;               
+    font-weight: bold;           
+    margin-right: 10px;          
+    vertical-align: top;     
+}
+button{
+    width: 150px;
+    border: 1px solid rgb(0, 0, 75);
+    border-radius: 5px;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+    margin: 20px 20px 0 auto;
+}
+
+button:hover{
+    background-color: rgb(0, 0, 75);
+    color: white;
+}
+
+/*---お問い合わせ---*/
+form {
+    max-width: 500px;       
+    margin: 0 auto;         
+    padding: 20px;
+    background: white;    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+form p{
+    line-height: 1.6;
+    margin: 20px 0 15px 0;
+    text-align: center;
+}
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: all 0.3s ease;   /*色が滑らかに変わる*/
+}
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form textarea:focus {
+    border-color: rgb(0, 0, 75);
+    box-shadow: 0 0 5px rgba(0,122,183,0.3);
+    outline: none;        /* デフォルトの青枠を消す */
+}
+form textarea {
+    min-height: 120px;
+    resize: vertical; /* 高さのみ変更可能 */
+}
+form input[type="submit"] {
+  background-color: #fff;                   
+  border: 1px solid rgb(0, 0, 75);      
+  border-radius: 5px;
+  padding: 5px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;    /* ホバー時に滑らかに変化 */
+}
+form input[type="submit"]:hover {
+  background-color: rgb(0, 0, 75);   
+  color: #fff;                 
+  border-color: rgb(0, 0, 75); 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.50);       
+}
+
+/* 初期状態: 未入力は灰色 */
+input, textarea {
+  background-color: #eee;   
+  border: 1px solid #ccc;   
+  transition: background-color 0.3s ease; /* 背景色が変わる時に0.3秒かけて滑らかに変化 */
+}
+
+/* 入力済み or フォーカス時は白 */
+input:not(:placeholder-shown),       /* プレースホルダーが表示されていない（入力済み）の input に適用 */
+textarea:not(:placeholder-shown),    /* プレースホルダーが表示されていない（入力済み）の textarea に適用 */
+input:focus,                         /* input にフォーカスが当たっている時に適用 */
+textarea:focus {                     /* textarea にフォーカスが当たっている時に適用 */
+  background-color: #fff;          /* 背景色を白に変更*/
+}
+
+
+/*---フッター---*/
+footer{
+    text-align: center;
+    background-color: white;
+    padding: 15px 0;
+    margin: 50px 0;
+}
+
+/*---ナビボタン---*/
+.floating-nav {
+  position: fixed;      /* 画面に固定してスクロールしても動かない */
+  bottom: 20px;         
+  right: 20px;        
+  display: flex;        
+  flex-direction: column; /* ボタンを縦方向に並べる */
+  gap: 10px;            /* ボタン間の縦の間隔を10pxに */
+  z-index: 1000;        
+}
+.nav-button {
+  font-size: 15px;
+  display: inline-block;                 /* 幅・高さを指定できるインライン要素に */
+  padding: 10px 16px;    
+  border: 1px solid rgb(0, 0, 75);               
+  background-color: white;          
+  color: rgb(0, 0, 75);                         
+  text-decoration: none;                 /* リンクの下線を消す */
+  border-radius: 5px;                    
+  text-align: center;                   
+  transition: background-color 0.3s,     /* 背景色の変化を滑らかに */
+              transform 0.2s;           /* 拡大縮小の変化も滑らかに */
+}
+.nav-button:hover {
+  background-color: rgb(0, 0, 75);
+  color: white;
+}
+
+/* ローディング画面（ページ全体の紙） */
+.loading {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: white;
+  z-index: 9999;
+
+  transform-origin: left center;   /* 左端を支点に回転 */
+  transform: rotateY(0deg);
+  transition: transform 3s ease;   /* 3秒かけて回転 */
+}
+
+/* ローディング終了 → ページがめくれる */
+.loading.hide {
+  transform: rotateY(-180deg);
+}
+
+/*---マウスカーソル---*/
+/*.cursor{
+    width: 15px;
+    height: 15px;
+    border: 2px solid #302f2f;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%,-50%);
+    transition: transform 0.1s ease;
+}*/
